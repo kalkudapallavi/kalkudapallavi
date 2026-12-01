@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Pallavi! 👋
 
-<!--
-**kalkudapallavi/kalkudapallavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Full Stack Developer
 
-Here are some ideas to get you started:
+I am a B.Sc Mathematics, Statistics and Data Science graduate with an interest in software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Python Full Stack Development
+- 💻 Skills: Python, Django, SQL, HTML, CSS, JavaScript, React JS
+- 🚀 Working on Python projects
+- 📍 Based in Telangana, India
+- 🎯 Interested in Python Developer and Full Stack Developer roles
+
+### Technical Skills
+- Programming: Python, JavaScript
+- Backend: Django
+- Frontend: HTML, CSS, React JS
+- Database: SQL
+
